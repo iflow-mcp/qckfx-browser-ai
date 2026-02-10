@@ -1,10 +1,10 @@
 {
-  "name": "@qckfx/browser-ai",
+  "name": "@iflow-mcp/qckfx-browser-ai",
   "version": "0.1.1",
   "description": "AI-powered MCP wrapper for browser automation",
   "main": "dist/index.js",
   "bin": {
-    "browser-ai": "./dist/index.js"
+    "iflow-mcp-qckfx-browser-ai": "./dist/index.js"
   },
   "scripts": {
     "build": "tsc",
